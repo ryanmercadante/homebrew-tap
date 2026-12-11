@@ -17,5 +17,8 @@ cask "pail" do
 
   app "Pail.app"
 
-  zap trash: "~/Library/Application Support/dev.pail.Pail"
+  zap trash: [
+    "~/Library/Application Support/dev.pail.Pail",
+    "~/Library/Application Support/dev.ryanmerc.Pail",
+  ]
 end
