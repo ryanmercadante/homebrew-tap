@@ -13,7 +13,7 @@ cask "pail" do
   end
 
   depends_on cask: "docker/tap/sbx"
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "Pail.app"
 
