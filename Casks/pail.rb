@@ -1,6 +1,6 @@
 cask "pail" do
-  version "0.3.1"
-  sha256 "438069dccd12305fca3c7f58bc041e388806b8fb7fa3439b41778d34d1952126"
+  version "0.4.0"
+  sha256 "074c028b054e9d0f6a4c4dff23aabffe4791ba6ad2a593b935c5bc72d6cf6996"
 
   url "https://github.com/ryanmercadante/pail/releases/download/v#{version}/Pail-#{version}-macos-universal.zip"
   name "Pail"
